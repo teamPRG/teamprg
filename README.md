@@ -1,7 +1,6 @@
-# My Portfolio Website
+# Welcome to Team PRG
 
-A sleek website showcasing consulting and management services, property portfolio, and booking functionality.
-
+Business + Realstate + Consulting + Management
 ## Features
 
 - Responsive design using Bootstrap
